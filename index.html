@@ -1,0 +1,93 @@
+<!-- 
+    Document Type Declaration: This is the document type declaration, 
+    which tells the browser that this is an HTML document.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 
+        Character Encoding: This meta tag specifies the character encoding 
+        for the HTML document, which is UTF-8 in this case.
+    -->
+    <meta charset="UTF-8">
+    
+    <!-- 
+        Viewport Settings: This meta tag controls the zooming and scaling 
+        of the webpage on mobile devices.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- 
+        Page Title: This sets the title of the page, which appears in the 
+        browser's title bar and in search engine results.
+    -->
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css"> <!-- To link the css file to HTML -->
+    
+</head>
+
+<!-- 
+    Body Section: This section contains the content of the HTML document.
+-->
+<body>
+    <!-- 
+        Game Container: This div element contains the entire game interface.
+    -->
+    <div>
+        <!-- 
+            Game Header: This h1 element displays the title of the game.
+        -->
+        <h1>Number Guessing Game</h1>
+        
+        <!-- 
+            Game Instructions: These p elements provide instructions to the player.
+        -->
+        <p>Try and guess a random number between 1 and 100</p>
+        <p>You have only 10 attempts to guess the number</p>
+        <br>
+        
+        <!-- 
+            Guess Form: This form element contains the input field and submit button 
+            for the player to enter their guesses.
+        -->
+        <form class="form">
+            <!-- 
+                Guess Label: This label element provides a description for the input field.
+            -->
+            <label for="guessField">Guess a number:</label><br><br>
+            
+            <!-- 
+                Guess Input Field: This input element allows the player to enter their guess.
+            -->
+            <input type="text" id="guessField" class="guessField" placeholder="Enter your guess">
+            
+            <!-- 
+                Submit Button: This input element submits the player's guess.
+            -->
+            <input type="submit" id="subt" value="Submit Guess" class="guessField">
+        </form>
+        
+        <!-- 
+            Result Container: This div element displays the results of the game.
+        -->
+        <div class="resultParas">
+            <!-- 
+                Previous Guesses: This p element displays the player's previous guesses.
+            -->
+            <p>Previous Guesses: <span class="guesses"></span></p>
+            
+            <!-- 
+                Guesses Remaining: This p element displays the number of guesses remaining.
+            -->
+            <p>Guesses Remaining: <span class="lastResult">10</span></p>
+            
+            <!-- 
+                Guess Feedback: This p element provides feedback on the player's guess.
+            -->
+            <p class="lowOrHi"></p>
+        </div>
+    </div>
+
+  <script src="script.js"></script>  
+</body>
+</html>
